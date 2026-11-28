@@ -6,7 +6,8 @@ Welcome to the official repository of **Trinity Numerica 2025**, an intra-school
 
 Trinity Numerica aims to promote mathematical excellence, logical reasoning, problem-solving, research, teamwork, and healthy academic competition among students.
 
-🌐 **Live Website:** https://yunin-robo.github.io/Trinity-Numerica.github.io/
+🌐 **Live Website:** [Trinity Numerica 2025](https://yunin-robo.github.io/Trinity-Numerica.github.io/)
+
 
 ---
 
